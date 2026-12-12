@@ -1,0 +1,8 @@
+deepagents==0.7.42
+fastapi==0.165.0
+groq==1.7.0
+langchain==1.5.2
+langchain-groq==1.2.1
+langgraph==1.2.24
+pydantic==2.14.4
+uvicorn==0.54.0
