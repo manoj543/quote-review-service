@@ -1,0 +1,9 @@
+{
+  "item": "USB-C docking station",
+  "quantity": 20,
+  "deadline_days": 10,
+  "quotes": [
+    {"supplier":"Deccan IT","unit_price_inr":"3100.00","freight_inr":"500.00","delivery_days":7,"terms":"One-year replacement warranty. Full payment before dispatch. Buyer pays return freight."},
+    {"supplier":"Metro Supply","unit_price_inr":"2950.00","freight_inr":"300.00","delivery_days":14,"terms":"Payment within 30 days. Faulty units must be reported within 48 hours."}
+  ]
+}
