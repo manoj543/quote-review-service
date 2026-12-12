@@ -9,6 +9,7 @@ from app import main
 from app.workflow import build_workflow
 
 
+
 @pytest.fixture
 def client(monkeypatch):
     monkeypatch.setenv("SERVICE_API_KEY", "demo")
